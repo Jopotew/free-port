@@ -1,0 +1,48 @@
+{
+  "name": "find-free-port",
+  "version": "0.1.3",
+  "description": "Encuentra un puerto libre con opciones (host, reintentos, rango, timeout, abort).",
+  "type": "module",
+  "exports": {
+    ".": {
+      "import": "./src/index.mjs"
+    }
+  },
+  "types": "./types/index.d.ts",
+  "main": "./src/index.mjs",
+  "files": [
+    "src/",
+    "bin/",
+    "types/",
+    "README.md",
+    "LICENSE"
+  ],
+  "bin": {
+    "find-port": "./bin/find-port.mjs"
+  },
+  "scripts": {
+    "dev": "node --trace-warnings demo.mjs",
+    "prepublishOnly": "npm test || echo \"(sin tests aún)\"",
+    "test": "node --eval \"console.log('ok')\""
+  },
+  "keywords": [
+    "port",
+    "free-port",
+    "network",
+    "devserver",
+    "cli"
+  ],
+  "author": "Juan Pablo Maletti",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Jopotew/free-port.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Jopotew/free-port/issues"
+  },
+  "homepage": "https://github.com/Jopotew/free-port#readme",
+  "engines": {
+    "node": ">=18"
+  }
+}
