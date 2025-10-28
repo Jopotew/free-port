@@ -209,4 +209,4 @@ Tests de estrés y CI
 
 📣 Changelog
 
-0.1.0 – Primera versión pública.
+0.1.3 – Primera versión pública.
